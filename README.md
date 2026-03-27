@@ -33,6 +33,8 @@ With UV Bakery you can simply export the UV and design over it using any graphic
 - Transparent background option
 - Anti-aliased output (2x / 4x SSAA)
 
+<br>
+
 ## Installation
 
 1. Purchase and download from [Gumroad](https://oblvyn.gumroad.com/l/octane_decal_importer)
@@ -51,6 +53,8 @@ With UV Bakery you can simply export the UV and design over it using any graphic
 
     Search '`UV Bakery`' then Drag & Drop to your layout.
 
+<br>
+
 ## First Run (IMPORTANT)
 
 The plugin installs the following required libraries automatically to a `libs` folder in the plugin's local directory.
@@ -60,6 +64,8 @@ The plugin installs the following required libraries automatically to a `libs` f
 - numpy
 
 If by any means it fails to install the libraries (or get any error message when running the plugin) you can try manually downloading the libs folder based on your Cinema 4D version from [HERE.](https://github.com/M-Jigar/UVBakery-C4D/tree/main/lib_bundles)
+
+<br>
 
 ## Usage
 
@@ -79,7 +85,9 @@ If by any means it fails to install the libraries (or get any error message when
 - Restart C4D
 - Check internet
 - Install manually in `/libs` (refer to [First Run](#FirstRun(IMPORTANT)))
-- 
+
+<br>
+
 ## Support
 
 If something breaks or behaves unexpectedly, open an issue in this repo or reach out to my [Email](jagfrost2002@gmail.com).
