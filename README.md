@@ -11,6 +11,10 @@ Cryptomatte allows you select the specific UV islands/polygons and work over it 
 An example use case is when you want to design a label/texutre/decal for a specific area of a 3D model which you have seperated in UV. Softwares like Substance Painter can already do it but its not always handy when you have yo work with small changes. <br>
 With UV Bakery you can simply export the UV and design over it using any graphics software!
 
+<p align="center">
+  <img src="images/sample_exports/UVBakery_source_to_outputs.png" alt="Sample To Outputs" width=1440/>
+</p>
+
 <br>
 <h3 align="center">
   ✦ Purchase & More Info → <a href="https://oblvyn.gumroad.com/l/octane_decal_importer"><u>GUMROAD</u></a> ✦
