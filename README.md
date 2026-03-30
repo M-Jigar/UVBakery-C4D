@@ -17,7 +17,7 @@ With UV Bakery you can simply export the UV and design over it using any graphic
 
 <br>
 <h3 align="center">
-  ✦ Purchase & More Info → <a href="https://oblvyn.gumroad.com/l/octane_decal_importer"><u>GUMROAD</u></a> ✦
+  ✦ Purchase & More Info → <a href="https://oblvyn.gumroad.com/l/uvbakery_c4d"><u>GUMROAD</u></a> ✦
 </h3>
 <br>
 
@@ -102,6 +102,6 @@ See `LICENSE` for details.
 
 <br>
 <h3 align="center">
-  ✦ Purchase & More Info → <a href="https://oblvyn.gumroad.com/l/octane_decal_importer"><u>GUMROAD</u></a> ✦
+  ✦ Purchase & More Info → <a href="https://oblvyn.gumroad.com/l/uvbakery_c4d"><u>GUMROAD</u></a> ✦
 </h3>
 <br>
