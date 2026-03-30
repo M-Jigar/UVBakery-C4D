@@ -67,7 +67,8 @@ The plugin installs the following required libraries automatically to a `libs` f
 - OpenEXR
 - numpy
 
-If by any means it fails to install the libraries (or get any error message when running the plugin) you can try manually downloading the libs folder based on your Cinema 4D version from [HERE.](https://github.com/M-Jigar/UVBakery-C4D/tree/main/lib_bundles)
+If by any means it fails to install the libraries (or get any error message when running the plugin) you can try manually downloading the libs files based on your Cinema 4D version from [HERE.](https://github.com/M-Jigar/UVBakery-C4D/tree/main/lib_bundles) <br>
+Paste/Extract them into the plugin's libs folder. (create one if not present)
 
 <br>
 
