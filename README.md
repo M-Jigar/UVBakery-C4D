@@ -17,7 +17,7 @@ With UV Bakery you can simply export the UV and design over it using any graphic
 
 <br>
 <h3 align="center">
-  ✦ Purchase & More Info → <a href="https://oblvyn.gumroad.com/l/uvbakery_c4d"><u>GUMROAD</u></a> ✦
+  ✦ Purchase at → <a href="https://payhip.com/b/xWEgC"><u>PAYHIP</u></a> | <a href="https://oblvyn.gumroad.com/l/uvbakery_c4d"><u>GUMROAD</u></a> ✦
 </h3>
 <br>
 
@@ -41,17 +41,15 @@ With UV Bakery you can simply export the UV and design over it using any graphic
 
 ## Installation
 
-1. Purchase and download from [Gumroad](https://oblvyn.gumroad.com/l/octane_decal_importer)
-
-2. Extract the folder into your C4D plugins folder:
+1. Extract the folder into your C4D plugins folder:
     
     eg. `Maxon\Cinema 4D <your_version>\Plugins`
 
-3. Run the plugin from:
+1. Run the plugin from:
     
     `Extensions > UV Bakery`
 
-4. You can also add as shortcut using c4d's Command Manager ...
+1. You can also add as shortcut using c4d's Command Manager ...
 
     `Window > Customization > Command Manager (Shift + F12)`
 
@@ -102,6 +100,6 @@ See `LICENSE` for details.
 
 <br>
 <h3 align="center">
-  ✦ Purchase & More Info → <a href="https://oblvyn.gumroad.com/l/uvbakery_c4d"><u>GUMROAD</u></a> ✦
+  ✦ Purchase at → <a href="https://payhip.com/b/xWEgC"><u>PAYHIP</u></a> | <a href="https://oblvyn.gumroad.com/l/uvbakery_c4d"><u>GUMROAD</u></a> ✦
 </h3>
 <br>
